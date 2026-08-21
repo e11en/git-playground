@@ -1,0 +1,54 @@
+:root {
+  --accent: #f7931a;
+  --tekst: #1c1c1c;
+  --achtergrond: #fdfdfd;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  font-family: system-ui, sans-serif;
+  color: var(--tekst);
+  background: var(--achtergrond);
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+h1 {
+  border-bottom: 4px solid var(--accent);
+  padding-bottom: 0.4rem;
+}
+
+h2 {
+  margin-top: 2.5rem;
+  font-size: 1.2rem;
+}
+
+.intro {
+  color: #555;
+}
+
+ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+li {
+  padding: 0.6rem 0.8rem;
+  margin-bottom: 0.4rem;
+  border-left: 4px solid var(--accent);
+  background: #f2f2f2;
+}
+
+li code {
+  font-weight: 600;
+}
+
+footer {
+  margin-top: 3rem;
+  font-size: 0.85rem;
+  color: #777;
+}
